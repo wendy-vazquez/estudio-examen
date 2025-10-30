@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card p-4 shadow-sm text-center">
+  {% if error %}
+    <div class="alert alert-danger">{{ error }}</div>
+  {% else %}
+    <h2>Resultados</h2>
+    <p><strong>TMB:</strong> {{ "%.2f"|format(tmb) }} kcal/día</p>
+    <p><strong>GET:</strong> {{ "%.2f"|format(get) }} kcal/día</p>
+  {% endif %}
+  <a href="{{ url_for('formulario') }}" class="btn btn-secondary mt-3">Volver</a>
+</div>
+{% endblock %}

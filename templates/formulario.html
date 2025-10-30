@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% block content%}
+<h2 class="mb-4 text-center">Calculadora de TMB y GET</h2>
+
+<form method="post" class="card p-4 shadow-sm">
+  <div class="mb-3">
+    <label>Peso (kg)</label>
+    <input type="number" name="peso" class="form-control" step="0.1" required>
+  </div>
+  <div class="mb-3">
+    <label>Altura (cm)</label>
+    <input type="number" name="altura" class="form-control" step="0.1" required>
+  </div>
+  <div class="mb-3">
+    <label>Edad (años)</label>
+    <input type="number" name="edad" class="form-control" required>
+  </div>
+
+  <div class="mb-3">
+    <label>Género:</label><br>
+    <input type="radio" name="genero" value="hombre" required> Hombre
+    <input type="radio" name="genero" value="mujer" required> Mujer
+  </div>
+
+  <div class="mb-3">
+    <label>Nivel de actividad</label>
+    <select name="actividad" class="form-select" required>
+      <option value="sedentario">Sedentario</option>
+      <option value="ligera">Actividad Ligera</option>
+      <option value="moderada">Actividad Moderada</option>
+      <option value="alta">Actividad Alta</option>
+    </select>
+  </div>
+
+  <button type="submit" class="btn btn-primary w-100">Calcular</button>
+</form>
+{% endblock %}
